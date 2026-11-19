@@ -71,3 +71,6 @@ The Kalman filter logic (prediction/correction steps, noise handling) is my own 
 ## License
 
 MIT — see `LICENSE`. Covers my own code in this repo only; it does not grant any rights to the original assignment brief or university-supplied material.
+
+## Note
+This has originally been completed in November 2025 and has been uploaded as a ROS2 node later here.
